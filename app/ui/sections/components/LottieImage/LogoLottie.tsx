@@ -1,6 +1,6 @@
 "use client";
 
-import Lottie from "react-lottie";
+import Lottie from "./Lottie";
 import { useState, useEffect } from "react";
 import animationData from "@/public/content/logoU4D.json";
 

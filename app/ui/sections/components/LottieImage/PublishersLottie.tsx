@@ -1,6 +1,6 @@
 "use client";
 
-import Lottie from "react-lottie";
+import Lottie from "./Lottie";
 import animationData from "@/public/content/publishersLottie.json";
 
 const defaultOptions = {
